@@ -4,7 +4,7 @@ sudo -v
 echo "正在拉取最新版本的仓库..."
 cd /tmp
 rm -rf LiteLoader
-git clone https://github.com/LiteLoaderQQNT/LiteLoaderQQNT.git LiteLoader
+git clone https://github.com/MrNya907/LiteLoaderQQNT.git LiteLoader
 
 # 移动到安装目录
 echo "拉取完成，正在安装LiteLoader..."

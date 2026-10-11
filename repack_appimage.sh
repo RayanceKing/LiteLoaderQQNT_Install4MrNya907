@@ -6,9 +6,9 @@ os_arch=${ARCH:=$(uname -m)}
 runtime_url="https://github.com/AppImage/AppImageKit/releases/download/13/runtime-$_arch"
 
 echo "正在获取 LiteLoaderQQNT 版本..."
-liteloaderqqnt_check_url="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT/releases/latest"
+liteloaderqqnt_check_url="https://github.com/MrNya907/LiteLoaderQQNT/releases/latest"
 liteloaderqqnt_version=$(basename "$(wget -t3 -T3 --spider "$liteloaderqqnt_check_url" 2>&1 | grep -m1 -o 'https://.*releases/tag[^ ]*')")
-liteloaderqqnt_url="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT/releases/latest/download/LiteLoaderQQNT.zip"
+liteloaderqqnt_url="https://github.com/MrNya907/LiteLoaderQQNT/releases/latest/download/LiteLoaderQQNT.zip"
 echo "最新 LiteLoaderQQNT 版本：$liteloaderqqnt_version"
 
 workdir="$PWD"
