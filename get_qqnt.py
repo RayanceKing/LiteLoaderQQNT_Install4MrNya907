@@ -3,14 +3,16 @@ from sys import exit, argv
 from os import mkdir
 from os.path import join as pjoin,isfile,isdir
 from shutil import copyfile
+from urllib.parse import urljoin
 
 # index2cdnjs
 def get1(r):
+    page_url = r
     r = get(r).text
     r = r[r.find("var rainbowConfigUrl") :]
     r = r[r.find('"') + 1 :]
     r = r[: r.find('"')]
-    return r
+    return urljoin(page_url, r)
 
 
 # content2link
